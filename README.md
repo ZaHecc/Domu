@@ -6,7 +6,7 @@ A single-file web app for researching a place you're thinking of moving to. Ente
 
 ## Use it
 
-1. Open `index.html` in a browser (or host it with GitHub Pages).
+1. Open `domu.html` in a browser (or host it with GitHub Pages).
 2. Get a free API key from [Geoapify](https://myprojects.geoapify.com) and paste it in the Settings tab.
 3. Enter an address in the Search tab and press **Find nearby**.
 
